@@ -1,0 +1,4 @@
+This is only a demo
+to store some word
+for the python activity
+that is to be solved by us.
